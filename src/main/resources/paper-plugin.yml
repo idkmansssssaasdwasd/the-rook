@@ -1,0 +1,5 @@
+name: KillEffect
+version: ${version}
+main: dev.killeffect.KillEffectPlugin
+api-version: "26.3"
+description: Player-kill-only effect with a luck system and a rook sacrifice.

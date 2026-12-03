@@ -1,0 +1,26 @@
+# Chance system. Every player-kill without the effect adds pity-bonus to the
+# killer's next roll (up to max-chance). The streak resets when the effect fires.
+# For testing, set base-chance to 1.0.
+luck:
+  base-chance: 0.25
+  pity-bonus: 0.05
+  max-chance: 0.60
+
+sound:
+  enabled: true
+  key: "killeffect:he_sacrifices_the_rook"
+  volume: 1.5
+  pitch: 1.0
+
+# Action bar shown to the killer (MiniMessage). Leave empty to disable.
+message: "<gold><bold>He sacrifices the rook!</bold></gold>"
+
+# The plugin sends the sound pack to players when they join, so you don't touch
+# server.properties. Replace YOUR_USER/YOUR_REPO with your GitHub repo.
+# Re-run: sha1sum pack/KillEffect-pack.zip if you ever change the audio.
+pack:
+  enabled: true
+  url: "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/pack/KillEffect-pack.zip"
+  sha1: "d3e2106ad6a935fc9d2d2395842b073f3109d198"
+  required: false
+  prompt: "<gold>Sound pack for the kill effect</gold>"
